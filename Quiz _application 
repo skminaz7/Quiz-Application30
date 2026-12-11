@@ -1,0 +1,74 @@
+# MINI PROJECT - ROLL NO. 30
+# Project Title: Quiz Application
+# Language: Python (Only Python Used)
+# Concepts Used: Lists, Dictionaries, Loops,
+#                If-Else, Functions
+print("INTERACTIVE  LIVE QUIZ MAKES FOR ENGAGING PYTHON")
+input("Hit the enter for start python quiz!")
+print("Instructions choose (A/B/C/D)")
+questions = [
+    'Question No: 1 Who developed Python Programming Language?',
+    'Question No: 2 Which of the following statements is true about Python?',
+    'Question No: 3 Which symbol is used for single-line comments in Python?',
+    'Question No: 4  Which of the following is a valid Python variable name?',
+    'Question No: 5  What does the range() function in Python return?',
+    'Question No: 6 Which of the following is not a valid data type in Python?',
+    'Question No: 7 Which type of Programming does Python support?',
+    'Question No : 8 Which of the following is the correct extension of the Python file? ',
+    'Question No : 9 All keywords in Python are in _________',
+    'Question No : 10  What will be the value of the following Python expression? print(4 + 3 % 5)'
+]
+
+options= (
+    ('A.Wick van Rossum','B.Rasmus Lerdorf','C.Guido van Rossum','D.Niene Stom'),
+    ('A.Python is a compiled language','B.Python is a high-level language','C. Python is primarily used for numerical computation only','D.Python is not suitable for web developmen'),
+    ('A.//','B.#','C.-','D./**/'),
+    ('A. 2var','B. _myVar','C.my-var','D. my var'),
+    ('A. A list of numbers','B.A tuple of numbers','C.A sequence of numbers','D. A dictionary of numbers'),
+    ('A.int','B.float','C.char','D.str'),
+    ('A.object-oriented programming','B. structured programming','C. functional programming','D.all of the method'),
+    ('A. .python','B. .pl','C. .py','D. .p'),
+    ('A. Capitalized','B.lower case','C.UPPER CASE','D.None of the mentioned'),
+    ('A.7','B.2','C.4','D.1')
+    
+)
+answers=('C','B','B','B','C','C','D','C','D','A')
+score = 0
+question_num = 0
+total= 10
+for question in questions:
+    print('========================================')
+    print(question)
+    for option in options[question_num]:
+        print(option)
+    guess = input("Enter the (A,B,C,D):").upper()
+    if guess == answers [question_num]:
+            print("Correct")
+            score += 10
+    else:
+            print("Incorrect")
+    input("Hit the enter for next question")
+      
+    question_num += 1
+# Final Score
+print("\n========================================")
+print("          QUIZ COMPLETED!")
+print("========================================")
+
+print("Your Total Score:", score, "/ 100")
+print("Correct Answers:", score // 10, "/ 10")
+print("Wrong Answers:", 10 - (score // 10), "/ 10")
+print("Percentage:", score, "%")
+
+if score == 100:
+    print("Excellent! Perfect Score!")
+elif score >= 80:
+    print("Outstanding Performance!")
+elif score >= 60:
+    print("Good Job! Keep Practicing!")
+elif score >= 40:
+    print("Nice Try! You Can Improve!")
+else:
+    print("Keep Learning! Better Luck Next Time!")
+
+ 
